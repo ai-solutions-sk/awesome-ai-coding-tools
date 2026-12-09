@@ -42,6 +42,7 @@ _Give it a task; it works across your repo._
 
 - **[Claude Code](https://claude.ai/code)** — Anthropic's coding agent: terminal, VS Code and JetBrains extensions, desktop app and web. `$20/mo (via Pro)` · [review](https://devtoolsreview.com/reviews/claude-code-review/)
 - **[Cline](https://cline.bot/)** — Open-source VS Code AI agent with Plan/Act modes, terminal execution, and MCP support. `Free (OSS)` · [review](https://devtoolsreview.com/reviews/cline-review/)
+- **[ProPR](https://propr.dev/)** — Runs GitHub issues in parallel with Docker and Git worktree isolation; requires self-hosting for the free tier and separately configured agent access. `Free (OSS)`
 - **[Aider](https://aider.chat/)** — Open-source terminal AI pair programmer with git integration and multi-LLM support. `Free (OSS)` · [review](https://devtoolsreview.com/reviews/aider-review/)
 
 ## Head-to-head comparisons
